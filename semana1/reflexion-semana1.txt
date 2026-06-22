@@ -1,0 +1,14 @@
+Pregunta 4:
+
+Respuesta:
+
+La relación que tienen estos tres es que todos se basan en la transparencia, la verdad y el
+el trabajo en equipo para construir un entorno digital confiable. Por un lado, el uso responsable
+de la información es el filtro clave que necesitamos en el día a día para no comernos las fake news y asegurarnos de consumir solo datos reales.
+Esto va totalmente de la mano con la participación ciudadana, que es cuando la gente se interesa de verdad,
+opina y actúa con argumentos de peso para generar un impacto positivo en la sociedad.
+Finalmente, Git lleva toda esa misma idea al plano del código, ya que es una herramienta que nos exige guardar cada avance de forma  honesta
+y ordenada, dejando claro qué hizo cada quién para que nadie se confunda ni se cruce con el trabajo del otro al momento de camellar en grupo. Al final, las tres
+disciplinas se conectan porque buscan que seamos ciudadanos digitales transparentes, estructurados
+y colaborativos, ya sea aportando ideas para mejorar la comunidad o programando juntos en equipo.
+
